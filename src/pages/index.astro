@@ -34,6 +34,7 @@ const stackGroups = [
 
 // Proyectos que se exhiben, en este orden. El resto sigue en projects.json pero no se muestra.
 const featured = [
+	"gabsy",
 	"content-creation-ia",
 	"atril",
 	"yts-player",
@@ -132,6 +133,7 @@ const yearOf = (p: (typeof projects)[number]) => isoDate(p.data.date).slice(0, 4
 							image={p.data.image}
 							url={p.data.link}
 							technologies={p.data.technologies}
+							live={p.data.live}
 							showYear={i === 0 || yearOf(p) !== yearOf(projects[i - 1])}
 						/>
 					))

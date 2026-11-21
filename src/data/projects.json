@@ -1,5 +1,18 @@
 [
   {
+    "id": "gabsy",
+    "title": "Gabsy",
+    "date": "Oct 25, 2026",
+    "description": "Mi estudio de software. Desarrollo a medida para negocios en Colombia: webs, sistemas, apps Android y automatizaciones con IA, con precios claros en COP y contacto directo por WhatsApp. Sitio estático en Astro con páginas por servicio e imágenes Open Graph generadas al compilar.",
+    "link": "https://gabsy.tech",
+    "technologies": [
+      "astro",
+      "tailwindcss",
+      "typescript"
+    ],
+    "live": true
+  },
+  {
     "id": "atril",
     "title": "Atril",
     "date": "Oct 16, 2026",

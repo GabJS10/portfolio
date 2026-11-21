@@ -9,7 +9,8 @@ const projects = defineCollection({
     technologies: z.array(z.string()),
     date: z.string(),
     link: z.string().url(),
-    image: z.string(),
+    image: z.string().optional(),
+    live: z.boolean().optional(),
   }),
 });
 

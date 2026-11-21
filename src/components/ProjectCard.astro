@@ -7,13 +7,14 @@ interface Props {
 	title: string;
 	description: string;
 	date: string;
-	image: string;
+	image?: string;
+	live?: boolean;
 	url: string;
 	technologies: string[];
 	showYear?: boolean;
 }
 
-const { id, title, url, date, description, image, technologies, showYear = true } = Astro.props;
+const { id, title, url, date, description, image, technologies, showYear = true, live = false } = Astro.props;
 
 const iso = isoDate(date);
 const year = iso.slice(0, 4);
@@ -47,13 +48,26 @@ const isRepo = url.includes("github.com");
 		aria-hidden="true"
 	>
 		<div class="aspect-[16/10] overflow-hidden bg-wall-2 shadow-[0_40px_60px_-40px_rgb(0_0_0/0.9)]">
-			<img
-				src={image}
-				alt=""
-				loading="lazy"
-				decoding="async"
-				class="work-image h-full w-full object-cover object-top"
-			/>
+			{
+				live ? (
+					// Se renderiza a 2× y se reduce a la mitad para que se vea como en escritorio; el clic cae en el enlace.
+					<iframe
+						src={url}
+						title={`Vista en vivo de ${title}`}
+						loading="lazy"
+						tabindex="-1"
+						class="work-image pointer-events-none h-[200%] w-[200%] origin-top-left scale-50 border-0"
+					/>
+				) : (
+					<img
+						src={image}
+						alt=""
+						loading="lazy"
+						decoding="async"
+						class="work-image h-full w-full object-cover object-top"
+					/>
+				)
+			}
 		</div>
 	</a>
 
