@@ -13,6 +13,24 @@
     "live": true
   },
   {
+    "id": "estudio",
+    "title": "Estudio",
+    "date": "Dic 16, 2026",
+    "description": "App web para estudiar con tus propios PDF y apuntes, al estilo Notion. Lector con subrayados de colores y notas al margen, páginas por bloques con menciones, diagramas Mermaid y fórmulas LaTeX, tarjetas con repetición espaciada (FSRS), quizzes, agenda, pomodoro y búsqueda dentro de los PDF. Un asistente de IA responde solo con el material del estudiante y cita la página (RAG con pgvector); cada usuario usa su propia clave de OpenRouter, guardada cifrada. Next.js con Row Level Security en Postgres y un worker en Python que procesa los PDF desde S3 y SQS.",
+    "link": "https://github.com/GabJS10/study-web-app",
+    "image": "/images/estudio.webp",
+    "technologies": [
+      "nextjs",
+      "typescript",
+      "react",
+      "postgresql",
+      "pgvector",
+      "redis",
+      "python",
+      "docker"
+    ]
+  },
+  {
     "id": "atril",
     "title": "Atril",
     "date": "Oct 16, 2026",
